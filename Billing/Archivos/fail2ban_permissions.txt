@@ -1,0 +1,7 @@
+asterisk@ip-10-67-157-184:/home/magnus$ ls -ld /etc/fail2ban/jail.local
+-rw-r--r-- 1 root root 1647 Mar 27  2024 /etc/fail2ban/jail.local
+asterisk@ip-10-67-157-184:/home/magnus$ ls -ld /etc/fail2ban/jail.d
+drwxr-xr-x 2 root root 4096 May 28  2025 /etc/fail2ban/jail.d
+asterisk@ip-10-67-157-184:/home/magnus$ ls -ld /etc/fail2ban/action.d
+drwxr-xr-x 2 root root 12288 May 28  2025 /etc/fail2ban/action.d
+asterisk@ip-10-67-157-184:/home/magnus$

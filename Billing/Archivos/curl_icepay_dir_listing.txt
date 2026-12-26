@@ -1,0 +1,37 @@
+HTTP/1.1 200 OK
+Date: Thu, 24 Dec 2026 18:10:40 GMT
+Server: Apache/2.4.62 (Debian)
+Vary: Accept-Encoding
+Content-Length: 3928
+Content-Type: text/html;charset=UTF-8
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+ <head>
+  <title>Index of /mbilling/lib/icepay</title>
+ </head>
+ <body>
+<h1>Index of /mbilling/lib/icepay</h1>
+  <table>
+   <tr><th valign="top"><img src="/icons/blank.gif" alt="[ICO]"></th><th><a href="?C=N;O=D">Name</a></th><th><a href="?C=M;O=A">Last modified</a></th><th><a href="?C=S;O=A">Size</a></th><th><a href="?C=D;O=A">Description</a></th></tr>
+   <tr><th colspan="5"><hr></th></tr>
+<tr><td valign="top"><img src="/icons/back.gif" alt="[PARENTDIR]"></td><td><a href="/mbilling/lib/">Parent Directory</a></td><td>&nbsp;</td><td align="right">  - </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-cc.php">icepay-cc.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">768 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-ddebit.php">icepay-ddebit.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">733 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-directebank.php">icepay-directebank.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">736 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-giropay.php">icepay-giropay.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">730 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-ideal.php">icepay-ideal.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">671 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-mistercash.php">icepay-mistercash.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">720 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-paypal.php">icepay-paypal.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">710 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-paysafecard.php">icepay-paysafecard.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">699 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-phone.php">icepay-phone.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">727 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-sms.php">icepay-sms.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">723 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay-wire.php">icepay-wire.php</a></td><td align="right">2024-02-27 09:44  </td><td align="right">699 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="icepay.php">icepay.php</a></td><td align="right">2024-03-27 10:55  </td><td align="right"> 25K</td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="null">null</a></td><td align="right">2024-09-13 00:17  </td><td align="right">  0 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="test">test</a></td><td align="right">2026-12-24 07:58  </td><td align="right">  0 </td><td>&nbsp;</td></tr>
+<tr><td valign="top"><img src="/icons/unknown.gif" alt="[   ]"></td><td><a href="testfile">testfile</a></td><td align="right">2026-12-24 07:58  </td><td align="right">  0 </td><td>&nbsp;</td></tr>
+   <tr><th colspan="5"><hr></th></tr>
+</table>
+<address>Apache/2.4.62 (Debian) Server at billing.thm Port 80</address>
+</body></html>
