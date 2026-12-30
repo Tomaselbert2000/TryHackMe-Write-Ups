@@ -1,0 +1,397 @@
+HTTP/1.1 200 OK
+Server: nginx/1.14.0 (Ubuntu)
+Date: Sun, 27 Dec 2026 15:32:18 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 10576
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"2950-XmFDVeSuW1QZBco/gel4Knxt5rQ"
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--<link href="global.css" rel="stylesheet">-->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+
+    <title>Cyprus National Bank</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand navbar-dark bg-dark p-3">
+  <div class="container">
+    <h3 class="navbar-brand">Cyprus National Bank | Admin Panel</h3>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a href="/" class="nav-link  ">Home</a>
+      </li>
+      <li class="nav-item">
+        <a href="/search" class="nav-link active">Search</a>
+      </li>
+      <li class="nav-item">
+        <a href="/settings" class="nav-link  ">Settings</a>
+      </li>
+      <li class="nav-item">
+        <a href="/messages" class="nav-link  ">Messages</a>
+      </li>
+      
+        <li class="nav-item">
+          <a href="/logout" class="nav-link  ">Logout</a>
+        </li>
+      
+    </ul> 
+  </div>
+</nav>
+
+    <div class="container">
+      <h2 class="text-center mb-4 mt-5">Account Search</h2>
+      
+      <form method="get" class="row d-flex flex-row align-items-center">
+        <div class="col-9">
+          <input name="name" type="text" placeholder="Search a name" class="w-100 p-2">
+        </div>    
+        <div class="col">
+          <button class="btn btn-dark w-100 btn-lg">Search</button>
+        </div>
+      </form>
+      <div class="mt-3 mb-5">
+        <table class="table table-bordered table-hover fs-5">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Balance</th>
+              <th>Phone</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td>Greg Hikaru</td>
+              <td>$49.389.308.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Avrora Arata</td>
+              <td>$43.329.700.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Phillip Price</td>
+              <td>$8.137.764.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Rene Barnaby</td>
+              <td>$83.233.700.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Marijose Kyoko</td>
+              <td>$91.888.000.400</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Zhang Yiming</td>
+              <td>$15.889.500.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Markos Alexandra</td>
+              <td>$80.611.330.700</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Kōji Patryk</td>
+              <td>$35.988.000.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Kalervo Nigel</td>
+              <td>$34.313.810.800</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Otto Giampiero</td>
+              <td>$39.117.230.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Tomás Bérenger</td>
+              <td>$15.797.471.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Tyrell Wellick</td>
+              <td>$20.855.900.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Michael Leilani</td>
+              <td>$55.659.901.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Kaapo Tu</td>
+              <td>$31.999.939.100</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Peter Natalia</td>
+              <td>$22.489.400.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Nando Katenka</td>
+              <td>$50.816.770.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Vittore Georgina</td>
+              <td>$34.841.570.500</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Pheobe Terance</td>
+              <td>$43.368.799.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Ella Cristián</td>
+              <td>$74.849.987.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Hibiki Firmin</td>
+              <td>$76.374.400.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Elisabet Elvire</td>
+              <td>$69.786.210.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Barb Laverne</td>
+              <td>$88.088.020.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Yurena Silvan </td>
+              <td>$16.431.030.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Natalka Ambrosio</td>
+              <td>$77.270.595.200</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Dionysios Concepción</td>
+              <td>$26.961.860.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Yevdokiya Hanna</td>
+              <td>$6.279.050.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Terrie Taisiya</td>
+              <td>$19.543.030.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Jenifer Mikhail</td>
+              <td>$31.433.481.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Terry Colby</td>
+              <td>$42.870.350.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Marinos Vincent</td>
+              <td>$84.787.900.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Kerneels Adalberto</td>
+              <td>$13.587.937.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Annick Maaria</td>
+              <td>$28.823.422.600</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Margaretta Takako</td>
+              <td>$19.792.600.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Zygmunt Loretta</td>
+              <td>$23.763.700.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Larry Page</td>
+              <td>$60.887.137.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Amancio Ortega</td>
+              <td>$35.110.800.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Sergey Brin</td>
+              <td>$27.125.000.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Zhong Shanshan</td>
+              <td>$17.288.679.900</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Gautam Adani</td>
+              <td>$70.069.866.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Jacqueline Marinos</td>
+              <td>$91.211.850.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Mattea Lou</td>
+              <td>$64.269.800.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Fredrick Yevhen</td>
+              <td>$70.028.100.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Vanja Pepe</td>
+              <td>$52.702.110.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Petrona Thu</td>
+              <td>$25.780.232.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Maryse Omar</td>
+              <td>$38.381.315.300</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Afonso Timotei</td>
+              <td>$76.371.146.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Francisco Javier Kyoko</td>
+              <td>$23.424.177.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Mara Galya</td>
+              <td>$57.576.120.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Mika Tao</td>
+              <td>$49.937.200.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Carlotta Kev </td>
+              <td>$42.232.600.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Lexa Ferdynand</td>
+              <td>$70.536.200.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Kitty Olle</td>
+              <td>$52.379.100.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Alyosha Shad</td>
+              <td>$74.124.492.800</td>
+              <td>***-***-***</td>
+            </tr>
+            
+            <tr>
+              <td>Melvin Bentley</td>
+              <td>$49.104.580.000</td>
+              <td>***-***-***</td>
+            </tr>
+            
+          </tbody>
+        </table> 
+      </div>
+    </div>
+  </body>
+</html>

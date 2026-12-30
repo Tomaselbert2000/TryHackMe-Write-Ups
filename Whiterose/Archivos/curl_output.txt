@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Server: nginx/1.14.0 (Ubuntu)
+Date: Sun, 27 Dec 2026 01:08:11 GMT
+Content-Type: text/html
+Content-Length: 57
+Last-Modified: Sun, 16 Jul 2023 01:32:11 GMT
+Connection: keep-alive
+ETag: "64b3489b-39"
+Accept-Ranges: bytes
+
+<script>
+location.href="http://cyprusbank.thm"
+</script>
