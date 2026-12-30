@@ -28,6 +28,7 @@ Las máquinas están agrupadas por su vector de ataque principal, para que el í
 | **Fools Mate** | Fácil | Escaneo de puertos, enumeración de directorios, OWASP Zap ByPass | [📄 Leer Write-up](./Fools_Mate/Fools_Mate.md) |
 | **Creative** | Fácil | Enumeración de subdominios, SSRF, crackeo de passphrase, librerías compartidas, abuso de variables de entorno | [📄 Leer Write-up](./Creative/Creative.md) |
 | **Billing** | Fácil | Command injection en MagnusBilling (CVE-2023-30258), Asterisk PBX, escalada vía AMI | [📄 Leer Write-up](./Billing/Billing.md) |
+| **Whiterose** | Fácil | IDOR, SSTI en EJS (RCE), CVE-2023-22809 (sudoedit), escalada vía sudoers | [📄 Leer Write-up](./Whiterose/Whiterose.md) |
 
 ### Credenciales & Cripto — Esteganografía, Hashes, Fuerza Bruta
 
